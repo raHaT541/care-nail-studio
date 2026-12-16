@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CARE Nail Studio — Unghie naturali al Pigneto, Roma</title><meta name="description" content="Nail studio al Pigneto: cosmetici bio, vegan e cruelty free, dry manicure, pedicure e ricostruzione gel.">
+<title>CARE Nail Studio — Unghie naturali al Pigneto, Roma</title><meta name="description" content="Nail studio al Pigneto: cosmetici bio, vegan e cruelty free.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%235A7247%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2730%27%20fill%3D%27%23F4F1E6%27%20text-anchor%3D%27middle%27%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -21,6 +21,23 @@ label{font-size:14px;font-weight:600}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:6px}
 .sticky a{display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:14.5px;line-height:1.15;min-height:42px;padding:9px 6px}
 footer{padding:34px 20px 20px;font-size:13px;opacity:.85}
+
+.phero{padding:52px 20px 30px}.phero .wrap{max-width:1080px;margin:auto}
+.crumb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.65;font-weight:700;margin-bottom:10px}
+.nav-d a{opacity:.75;padding:6px 2px}.nav-d a.on{opacity:1}
+details{padding:16px 0;border-top:1px solid #8884}details summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none}
+details summary::-webkit-details-marker{display:none}details p{opacity:.82;margin-top:8px;max-width:640px}
+.hours{width:100%;max-width:460px;border-collapse:collapse}.hours td{padding:11px 0;border-top:1px solid #8884}
+.hours td:last-child{text-align:right;font-weight:700}
+.steps{display:grid;gap:14px;margin-top:8px}@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.cta-band{text-align:center}
+.mpanel nav a.on{font-weight:800}
+@media(min-width:820px){.sticky{display:none!important}body{padding-bottom:0!important}}
+@keyframes mfade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes mright{from{transform:translateX(105%)}to{transform:none}}
+@keyframes mleft{from{transform:translateX(-105%)}to{transform:none}}
+@keyframes mdown{from{transform:translateY(-105%)}to{transform:none}}
+@keyframes mup{from{transform:translateY(105%)}to{transform:none}}
 
 body{font-family:Inter,system-ui,sans-serif;background:#F4F1E6;color:#22301F}
 .hdr{background:rgba(244,241,230,.92);backdrop-filter:blur(8px);border-bottom:1px solid #22301F22}
@@ -43,37 +60,40 @@ h1 em{color:#5A7247}h2{font-family:Fraunces,serif;font-weight:500;font-size:clam
 .sticky{left:14px;right:14px;bottom:12px;background:rgba(244,241,230,.32);backdrop-filter:blur(14px);border:1px solid #22301F33;border-radius:999px;padding:6px}
 .sticky a{flex:1;border-radius:999px}.sticky a:first-child{background:#5A7247;color:#fff}
 .tel{font-family:Fraunces,serif;font-size:24px}.maplink{color:#5A7247;font-weight:700}.addr{font-size:18px}
+
+.nav-d a.on{color:#5A7247;border-bottom:2px solid #C08A3E}
+.mpanel{background:#F4F1E6;padding:20px 22px;display:none;flex-direction:column}
+.mpanel.open{display:flex}
+.mpanel .mtop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #22301F33;padding-bottom:14px}
+.mpanel .mtop b{font-family:Fraunces,serif;font-size:17px}
+.mpanel .x{font-size:24px;background:none;border:0;cursor:pointer;color:#22301F;width:44px;height:44px}
+.mpanel nav{padding-top:18px}
+.mpanel nav a{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid #22301F22;animation:mfade .45s both}
+.mpanel nav a:nth-child(2){animation-delay:.05s}.mpanel nav a:nth-child(3){animation-delay:.1s}
+.mpanel nav a:nth-child(4){animation-delay:.15s}.mpanel nav a:nth-child(5){animation-delay:.2s}
+.mpanel nav a i{font-style:normal;font-family:Fraunces,serif;color:#C08A3E;font-size:14px;flex:0 0 26px}
+.mpanel nav a span{font-family:Fraunces,serif;font-size:23px;line-height:1.1}
+.mpanel nav a small{display:block;font-family:Inter,sans-serif;font-size:13px;opacity:.65;margin-top:2px}
+.mpanel nav a.on span{color:#5A7247;font-style:italic}
+.mpanel .mfoot{margin-top:auto;padding-top:18px;font-size:14px;opacity:.8}
+.phero h1{font-size:clamp(38px,10vw,68px)}
 </style></head><body>
-<header class="hdr"><div class="logo">C</div><div class="brand"><b>CARE Nail Studio</b><small>Unghie naturali · Pigneto</small></div><nav class="nav-d"><a href="#servizi">Servizi</a><a href="#listino">Listino</a><a href="#chi-siamo">Chi siamo</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><button class="x" data-close aria-label="Chiudi menu">✕</button><nav><a href="#servizi"><span>Servizi</span></a><a href="#listino"><span>Listino</span></a><a href="#chi-siamo"><span>Chi siamo</span></a><a href="#prenota"><span>Prenota</span></a><a href="#contatti"><span>Contatti</span></a></nav></div><section class="hero"><div class="wrap"><p class="kicker">Pigneto · Roma</p>
+<header class="hdr"><div class="logo">C</div><div class="brand"><b>CARE Nail Studio</b><small>Unghie naturali · Pigneto</small></div><nav class="nav-d"><a href="index.html" class="on">Home</a><a href="servizi.html" class="">Servizi</a><a href="listino.html" class="">Listino</a><a href="prenota.html" class="">Prenota</a><a href="contatti.html" class="">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><div class="mtop"><b>CARE Nail Studio</b><button class="x" data-close aria-label="Chiudi menu">✕</button></div>
+<nav><a href="index.html" class="on"><i>01</i><span>Home<small>Torna alla home</small></span></a><a href="servizi.html" class=""><i>02</i><span>Servizi<small>Trattamenti e cure</small></span></a><a href="listino.html" class=""><i>03</i><span>Listino<small>Prezzi chiari, senza sorprese</small></span></a><a href="prenota.html" class=""><i>04</i><span>Prenota<small>Richiedi il tuo appuntamento</small></span></a><a href="contatti.html" class=""><i>05</i><span>Contatti<small>Orari, mappa e telefono</small></span></a></nav><p class="mfoot">Via Guglielmo Albimonte 4b, Pigneto<br><a href="tel:+393282110096">+39 328 211 0096</a></p></div><section class="hero"><div class="wrap"><p class="kicker">Pigneto · Roma</p>
 <h1>La cura delle unghie, <em>in modo naturale.</em></h1>
 <p class="sub">Cosmetici bio, vegan e cruelty free. Manicure precisa, atmosfera rilassata, nessuna fretta.</p>
-<a class="btn" href="https://wa.me/393282110096?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">Prenota su WhatsApp</a><a class="btn alt" href="#listino">Listino</a></div></section>
-<section id="servizi"><div class="wrap"><h2>Servizi</h2>
-<div class="row"><span class="num">01</span><div><h3>Dry manicure semipermanente</h3><p>Manicure a secco, precisa e duratura, con cosmetici bio e vegan.</p></div><span class="pr">€36</span></div><div class="row"><span class="num">02</span><div><h3>Pedicure completa</h3><p>Pedicure con semipermanente e cura del piede.</p></div><span class="pr">€30</span></div><div class="row"><span class="num">03</span><div><h3>Ricostruzione gel</h3><p>Allungamento in gel, effetto naturale.</p></div><span class="pr">€55</span></div><div class="row"><span class="num">04</span><div><h3>Trattamento spa mani</h3><p>Scrub, idratazione profonda e massaggio.</p></div><span class="pr">€16</span></div>
-</div></section>
-<section class="band" id="chi-siamo"><div class="wrap"><h2>Chi siamo</h2>
-<p>CARE è lo studio di Via Guglielmo Albimonte, al Pigneto: prodotti professionali scelti con attenzione, igiene garantita e trattamenti pensati per la salute dell'unghia prima che per l'effetto.</p></div></section>
-<section id="listino"><div class="wrap"><h2>Listino</h2>
-<div class="row"><div><h3>Manicure classica</h3></div><span class="pr">€18</span></div><div class="row"><div><h3>Copertura gel</h3></div><span class="pr">€45</span></div><div class="row"><div><h3>Ritocco gel</h3></div><span class="pr">€40</span></div><div class="row"><div><h3>Scrub mani + massaggio</h3></div><span class="pr">€8</span></div><div class="row"><div><h3>Rimozione semipermanente</h3></div><span class="pr">€10</span></div><div class="row"><div><h3>Nail art (per unghia)</h3></div><span class="pr">da €2</span></div>
-<p class="sub">Prezzi indicativi: il costo finale dipende da lunghezza e stato delle unghie.</p></div></section>
-<section id="prenota" class=""><div class="wrap"><h2>Prenota</h2>
-<p class="sub">Scegli servizio, giorno e orario: la richiesta parte su WhatsApp, la conferma arriva in chat.</p>
-<form id="bf"><label>Servizio</label><select id="bs"><option>Dry manicure semipermanente</option><option>Pedicure completa</option><option>Ricostruzione gel</option><option>Trattamento spa mani</option><option>Manicure classica</option><option>Copertura gel</option></select>
-<label>Giorno preferito</label><input type="date" id="bd">
-<label>Orario preferito</label><input type="time" id="bt">
-<label>Il tuo nome</label><input id="bn" placeholder="Nome e cognome">
-<button class="btn" type="submit">Invia su WhatsApp</button></form></div></section>
-<section id="contatti" class=""><div class="wrap"><h2>Dove siamo</h2>
-<p class="addr">Via Guglielmo Albimonte 4b, 00176 Roma</p><p>Mar–Ven 09:30–18:30 · Sab 10:00–17:00</p>
-<p><a class="tel" href="tel:+393282110096">+39 328 211 0096</a></p>
-<p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=CARE%20Nail%20Studio%20Via%20Guglielmo%20Albimonte%204b%2C%2000176%20Roma" target="_blank" rel="noopener">Apri in Google Maps →</a></p>
-</div></section>
-<footer><div class="wrap">CARE Nail Studio · Via Guglielmo Albimonte 4b, 00176 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="https://wa.me/393282110096?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a><a href="tel:+393282110096">Chiama</a></div>
+<a class="btn" href="https://wa.me/393282110096?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">Prenota su WhatsApp</a><a class="btn alt" href="listino.html">Listino</a></div></section>
+<section><div class="wrap"><h2>I trattamenti più richiesti</h2><div class="row"><span class="num">01</span><div><h3>Dry manicure semipermanente</h3><p>Manicure a secco, precisa e duratura, con cosmetici bio e vegan.</p></div><span class="pr">€36</span></div><div class="row"><span class="num">02</span><div><h3>Pedicure completa</h3><p>Pedicure con semipermanente e cura del piede.</p></div><span class="pr">€30</span></div><div class="row"><span class="num">03</span><div><h3>Ricostruzione gel</h3><p>Allungamento in gel, effetto naturale.</p></div><span class="pr">€55</span></div><div class="row"><span class="num">04</span><div><h3>Trattamento spa mani</h3><p>Scrub, idratazione profonda e massaggio.</p></div><span class="pr">€16</span></div>
+<p style="margin-top:20px"><a class="maplink" href="servizi.html">Tutti i servizi →</a></p></div></section>
+<section class="band"><div class="wrap"><h2>Chi siamo</h2>
+<p>CARE è lo studio di Via Guglielmo Albimonte, al Pigneto: prodotti professionali scelti con attenzione, igiene garantita e trattamenti pensati per la salute dell'unghia prima che per l'effetto. Ogni appuntamento inizia con una valutazione dello stato naturale dell'unghia.</p></div></section>
+<section class="cta-band"><div class="wrap"><h2>Pronta a prenderti cura di te?</h2>
+<a class="btn" href="prenota.html">Prenota un appuntamento</a></div></section><footer><div class="wrap">CARE Nail Studio · Via Guglielmo Albimonte 4b, 00176 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="https://wa.me/393282110096?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a><a href="tel:+393282110096">Chiama</a></div>
 <script>
 var p=document.getElementById('mp'),b=document.getElementById('burger');
 function tog(o){p.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
 b.addEventListener('pointerdown',function(e){e.preventDefault();tog(true)});
-p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]')||e.target.closest('a'))tog(false)});
+p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]'))tog(false)});
 var bf=document.getElementById('bf');
 if(bf)bf.addEventListener('submit',function(e){e.preventDefault();
 var m='Ciao, vorrei prenotare: '+document.getElementById('bs').value;

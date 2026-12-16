@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prenota — CARE Nail Studio</title><meta name="description" content="Prenota il tuo appuntamento su WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%235A7247%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2730%27%20fill%3D%27%23F4F1E6%27%20text-anchor%3D%27middle%27%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-size:16px;line-height:1.6;overflow-x:hidden;padding-bottom:78px}
+a{text-decoration:none;color:inherit}img,svg{max-width:100%}
+.hdr{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:10px 16px}
+.brand{flex:1;min-width:0;line-height:1.15}.brand b{font-size:17px;font-weight:800;white-space:nowrap}
+.brand small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.75}
+.burger{width:48px;height:48px;flex:0 0 48px;border:0;cursor:pointer;font-size:22px;display:grid;place-items:center;background:none;color:inherit}
+.nav-d{display:none;gap:24px;font-size:15px;font-weight:600}
+@media(min-width:820px){.burger{display:none}.nav-d{display:flex}section{padding:84px 24px}.sticky{display:none}body{padding-bottom:0}}
+.mpanel{position:fixed;inset:0;z-index:90;display:none}.mpanel.open{display:block}
+.mpanel nav a{display:flex;align-items:center;min-height:54px;font-size:15.5px}
+section{padding:56px 20px}.wrap{max-width:1080px;margin:auto}
+input,select,textarea{width:100%;padding:14px;font-size:16px;margin:6px 0 14px;font-family:inherit;border:1px solid #0002;border-radius:10px;background:#fff;color:#222}
+label{font-size:14px;font-weight:600}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:6px}
+.sticky a{display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:14.5px;line-height:1.15;min-height:42px;padding:9px 6px}
+footer{padding:34px 20px 20px;font-size:13px;opacity:.85}
+
+.phero{padding:52px 20px 30px}.phero .wrap{max-width:1080px;margin:auto}
+.crumb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.65;font-weight:700;margin-bottom:10px}
+.nav-d a{opacity:.75;padding:6px 2px}.nav-d a.on{opacity:1}
+details{padding:16px 0;border-top:1px solid #8884}details summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none}
+details summary::-webkit-details-marker{display:none}details p{opacity:.82;margin-top:8px;max-width:640px}
+.hours{width:100%;max-width:460px;border-collapse:collapse}.hours td{padding:11px 0;border-top:1px solid #8884}
+.hours td:last-child{text-align:right;font-weight:700}
+.steps{display:grid;gap:14px;margin-top:8px}@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.cta-band{text-align:center}
+.mpanel nav a.on{font-weight:800}
+@media(min-width:820px){.sticky{display:none!important}body{padding-bottom:0!important}}
+@keyframes mfade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes mright{from{transform:translateX(105%)}to{transform:none}}
+@keyframes mleft{from{transform:translateX(-105%)}to{transform:none}}
+@keyframes mdown{from{transform:translateY(-105%)}to{transform:none}}
+@keyframes mup{from{transform:translateY(105%)}to{transform:none}}
+
+body{font-family:Inter,system-ui,sans-serif;background:#F4F1E6;color:#22301F}
+.hdr{background:rgba(244,241,230,.92);backdrop-filter:blur(8px);border-bottom:1px solid #22301F22}
+.logo{width:42px;height:42px;flex:0 0 42px;border:1px solid #5A7247;border-radius:50%;display:grid;place-items:center;color:#5A7247;font-family:Fraunces,serif;font-size:19px}
+.brand b{font-family:Fraunces,serif;letter-spacing:.02em}
+.hero{padding:64px 20px 48px}.kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#5A7247;font-weight:700}
+h1{font-family:Fraunces,serif;font-weight:500;font-size:clamp(42px,11vw,84px);line-height:1.02;margin:14px 0}
+h1 em{color:#5A7247}h2{font-family:Fraunces,serif;font-weight:500;font-size:clamp(30px,7vw,46px);margin-bottom:12px}
+.sub{max-width:560px;opacity:.85}.btn{display:inline-block;margin-top:22px;background:#22301F;color:#F4F1E6;padding:15px 28px;border-radius:999px;font-weight:700;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:none;color:#22301F;border:1px solid #22301F;margin-left:8px}
+.row{display:flex;gap:16px;align-items:baseline;padding:20px 0;border-top:1px solid #22301F2b}
+.row .num{font-family:Fraunces,serif;color:#C08A3E;font-size:15px;flex:0 0 34px}
+.row h3{font-family:Fraunces,serif;font-weight:600;font-size:21px}.row p{opacity:.8;font-size:15px}
+.row .pr{margin-left:auto;font-family:Fraunces,serif;font-size:20px;white-space:nowrap}
+.band{background:#DCE3CF}.band .wrap{display:grid;gap:10px}
+@media(min-width:820px){.band .wrap{grid-template-columns:1fr 1fr;gap:40px}}
+.mpanel{background:#F4F1E6;padding:22px}.mpanel .x{float:right;font-size:26px;background:none;border:0;cursor:pointer;color:#22301F}
+.mpanel nav{clear:both;padding-top:40px}.mpanel nav a{font-family:Fraunces,serif;font-size:15.5px;padding:8px 0;border-bottom:1px solid #22301F22}
+.mpanel nav a span{font-size:30px;margin-right:14px}
+.sticky{left:14px;right:14px;bottom:12px;background:rgba(244,241,230,.32);backdrop-filter:blur(14px);border:1px solid #22301F33;border-radius:999px;padding:6px}
+.sticky a{flex:1;border-radius:999px}.sticky a:first-child{background:#5A7247;color:#fff}
+.tel{font-family:Fraunces,serif;font-size:24px}.maplink{color:#5A7247;font-weight:700}.addr{font-size:18px}
+
+.nav-d a.on{color:#5A7247;border-bottom:2px solid #C08A3E}
+.mpanel{background:#F4F1E6;padding:20px 22px;display:none;flex-direction:column}
+.mpanel.open{display:flex}
+.mpanel .mtop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #22301F33;padding-bottom:14px}
+.mpanel .mtop b{font-family:Fraunces,serif;font-size:17px}
+.mpanel .x{font-size:24px;background:none;border:0;cursor:pointer;color:#22301F;width:44px;height:44px}
+.mpanel nav{padding-top:18px}
+.mpanel nav a{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid #22301F22;animation:mfade .45s both}
+.mpanel nav a:nth-child(2){animation-delay:.05s}.mpanel nav a:nth-child(3){animation-delay:.1s}
+.mpanel nav a:nth-child(4){animation-delay:.15s}.mpanel nav a:nth-child(5){animation-delay:.2s}
+.mpanel nav a i{font-style:normal;font-family:Fraunces,serif;color:#C08A3E;font-size:14px;flex:0 0 26px}
+.mpanel nav a span{font-family:Fraunces,serif;font-size:23px;line-height:1.1}
+.mpanel nav a small{display:block;font-family:Inter,sans-serif;font-size:13px;opacity:.65;margin-top:2px}
+.mpanel nav a.on span{color:#5A7247;font-style:italic}
+.mpanel .mfoot{margin-top:auto;padding-top:18px;font-size:14px;opacity:.8}
+.phero h1{font-size:clamp(38px,10vw,68px)}
+</style></head><body>
+<header class="hdr"><div class="logo">C</div><div class="brand"><b>CARE Nail Studio</b><small>Unghie naturali · Pigneto</small></div><nav class="nav-d"><a href="index.html" class="">Home</a><a href="servizi.html" class="">Servizi</a><a href="listino.html" class="">Listino</a><a href="prenota.html" class="on">Prenota</a><a href="contatti.html" class="">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><div class="mtop"><b>CARE Nail Studio</b><button class="x" data-close aria-label="Chiudi menu">✕</button></div>
+<nav><a href="index.html" class=""><i>01</i><span>Home<small>Torna alla home</small></span></a><a href="servizi.html" class=""><i>02</i><span>Servizi<small>Trattamenti e cure</small></span></a><a href="listino.html" class=""><i>03</i><span>Listino<small>Prezzi chiari, senza sorprese</small></span></a><a href="prenota.html" class="on"><i>04</i><span>Prenota<small>Richiedi il tuo appuntamento</small></span></a><a href="contatti.html" class=""><i>05</i><span>Contatti<small>Orari, mappa e telefono</small></span></a></nav><p class="mfoot">Via Guglielmo Albimonte 4b, Pigneto<br><a href="tel:+393282110096">+39 328 211 0096</a></p></div><section class="phero"><div class="wrap"><p class="crumb">Home / Prenota</p>
+<h1>Prenota</h1><p class="sub">Scegli servizio, giorno e orario: la richiesta parte su WhatsApp, la conferma arriva in chat.</p></div></section>
+<section style="padding-top:6px"><div class="wrap"><div class="steps">
+<div><h3>1 · Scegli</h3><p>Servizio, giorno e orario che preferisci.</p></div>
+<div><h3>2 · Invia</h3><p>La richiesta parte su WhatsApp, già compilata.</p></div>
+<div><h3>3 · Conferma</h3><p>Ricevi la conferma in chat, senza telefonate.</p></div></div>
+<form id="bf" style="margin-top:26px"><label>Servizio</label><select id="bs"><option>Dry manicure semipermanente</option><option>Pedicure completa</option><option>Ricostruzione gel</option><option>Trattamento spa mani</option><option>Manicure classica</option><option>Copertura gel</option></select>
+<label>Giorno preferito</label><input type="date" id="bd">
+<label>Orario preferito</label><input type="time" id="bt">
+<label>Il tuo nome</label><input id="bn" placeholder="Nome e cognome">
+<button class="btn" type="submit">Invia su WhatsApp</button></form></div></section><footer><div class="wrap">CARE Nail Studio · Via Guglielmo Albimonte 4b, 00176 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="https://wa.me/393282110096?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a><a href="tel:+393282110096">Chiama</a></div>
+<script>
+var p=document.getElementById('mp'),b=document.getElementById('burger');
+function tog(o){p.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+b.addEventListener('pointerdown',function(e){e.preventDefault();tog(true)});
+p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]'))tog(false)});
+var bf=document.getElementById('bf');
+if(bf)bf.addEventListener('submit',function(e){e.preventDefault();
+var m='Ciao, vorrei prenotare: '+document.getElementById('bs').value;
+var d=document.getElementById('bd').value,t=document.getElementById('bt').value,n=document.getElementById('bn').value;
+if(d)m+=' il '+d;if(t)m+=' alle '+t;if(n)m+='. Sono '+n;
+window.open('https://wa.me/393282110096?text='+encodeURIComponent(m),'_blank');});
+</script></body></html>
